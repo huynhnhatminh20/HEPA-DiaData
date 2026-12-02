@@ -1,0 +1,22 @@
+# Raw & large processed datasets (CC BY-NC 4.0 / >100MB)
+DiaData/raw/
+DiaData/processed/*.parquet
+data/
+
+# Upstream HEPA repo clone (clone separately from Forgis-Labs/HEPA)
+HEPA-repo/
+
+# Kaggle bundles & pulled kernel outputs
+kaggle_bundle/
+kaggle_kernel/output/
+kaggle_kernel/output_live/
+
+# Logs, checkpoints & Python caches
+logs/
+checkpoints/
+*.pt
+*.pth
+*.npz
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

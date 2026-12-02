@@ -1,0 +1,1255 @@
+{
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "stratify": "(has_event x Database)",
+  "splits": {
+    "train": [
+      "004_D1NAMO",
+      "1.0_SHD",
+      "10.0_DLCP3",
+      "1007_0_20210726_ShanghaiT1D",
+      "106.0_CITY",
+      "107.0_CITY",
+      "108.0_PEDAP",
+      "109.0_DLCP3",
+      "112.0_RBG",
+      "112.0_WISDM",
+      "115.0_RT-CGM",
+      "116.0_SENCE",
+      "116.0_WISDM",
+      "12.0_WISDM",
+      "120.0_DLCP3",
+      "121.0_DLCP3",
+      "122.0_RT-CGM",
+      "123.0_CITY",
+      "123.0_DLCP3",
+      "123.0_SHD",
+      "126.0_CITY",
+      "127.0_SENCE",
+      "129.0_CITY",
+      "13.0_RT-CGM",
+      "13.0_WISDM",
+      "132.0_RBG",
+      "135.0_DLCP3",
+      "135.0_SHD",
+      "136.0_CITY",
+      "136.0_DLCP3",
+      "137.0_SENCE",
+      "137.0_SHD",
+      "138.0_SENCE",
+      "139.0_WISDM",
+      "14.0_PEDAP",
+      "15.0_RBG",
+      "152.0_WISDM",
+      "155.0_RBG",
+      "159.0_WISDM",
+      "160.0_DLCP3",
+      "160.0_SHD",
+      "161.0_CITY",
+      "163.0_CITY",
+      "164.0_DLCP3",
+      "165.0_WISDM",
+      "166.0_CITY",
+      "169.0_SHD",
+      "17.0_SENCE",
+      "170.0_RBG",
+      "171.0_RBG",
+      "174.0_CITY",
+      "174.0_RT-CGM",
+      "175.0_WISDM",
+      "181.0_RBG",
+      "185.0_RBG",
+      "186.0_RT-CGM",
+      "189.0_WISDM",
+      "201.0_SHD",
+      "203.0_WISDM",
+      "209.0_RT-CGM",
+      "21.0_RBG",
+      "21.0_SENCE",
+      "213.0_RBG",
+      "213.0_RT-CGM",
+      "214.0_RBG",
+      "215.0_WISDM",
+      "217.0_RBG",
+      "218.0_RT-CGM",
+      "218.0_WISDM",
+      "22.0_PEDAP",
+      "226.0_RT-CGM",
+      "227.0_RT-CGM",
+      "23.0_DLCP3",
+      "23.0_SHD",
+      "236.0_RBG",
+      "236.0_RT-CGM",
+      "24.0_RT-CGM",
+      "261.0_RT-CGM",
+      "283.0_RBG",
+      "287.0_RT-CGM",
+      "296.0_RT-CGM",
+      "305.0_RT-CGM",
+      "308.0_RT-CGM",
+      "31.0_WISDM",
+      "321.0_RT-CGM",
+      "33.0_DLCP3",
+      "34.0_RT-CGM",
+      "34.0_SHD",
+      "341.0_RT-CGM",
+      "35.0_RBG",
+      "35.0_SHD",
+      "362.0_RT-CGM",
+      "369.0_RT-CGM",
+      "38.0_RBG",
+      "381.0_RT-CGM",
+      "383.0_RT-CGM",
+      "393.0_RT-CGM",
+      "398.0_RT-CGM",
+      "40.0_SHD",
+      "40.0_WISDM",
+      "405.0_RT-CGM",
+      "41.0_SENCE",
+      "43.0_DLCP3",
+      "43.0_RBG",
+      "43.0_SHD",
+      "434.0_RT-CGM",
+      "436.0_RT-CGM",
+      "441.0_RT-CGM",
+      "45.0_PEDAP",
+      "459.0_RT-CGM",
+      "472.0_RT-CGM",
+      "488.0_RT-CGM",
+      "491.0_RT-CGM",
+      "5.0_RT-CGM",
+      "5.0_WISDM",
+      "502.0_RT-CGM",
+      "51.0_CITY",
+      "53.0_SENCE",
+      "59.0_SHD",
+      "62.0_WISDM",
+      "63.0_SHD",
+      "65.0_RBG",
+      "66.0_SHD",
+      "67.0_PEDAP",
+      "7.0_PEDAP",
+      "73.0_SENCE",
+      "77.0_PEDAP",
+      "81.0_DLCP3",
+      "81.0_RBG",
+      "81.0_RT-CGM",
+      "85.0_SHD",
+      "86.0_CITY",
+      "86.0_DLCP3",
+      "86.0_PEDAP",
+      "9.0_CITY",
+      "9.0_SENCE",
+      "92.0_SENCE",
+      "95.0_SHD",
+      "95.0_WISDM",
+      "96.0_SENCE",
+      "97.0_RT-CGM",
+      "995.0_DDATSHR",
+      "HUPA0019P_HUPA-UCM",
+      "HUPA0028P_HUPA-UCM",
+      "T1GDUJA"
+    ],
+    "val": [
+      "106.0_PEDAP",
+      "123.0_RBG",
+      "126.0_WISDM",
+      "127.0_RBG",
+      "136.0_SHD",
+      "145.0_SHD",
+      "150.0_DLCP3",
+      "159.0_CITY",
+      "166.0_RBG",
+      "170.0_RT-CGM",
+      "172.0_RT-CGM",
+      "187.0_SHD",
+      "237.0_RT-CGM",
+      "24.0_DLCP3",
+      "266.0_RT-CGM",
+      "28.0_DLCP3",
+      "29.0_SENCE",
+      "290.0_RBG",
+      "30.0_WISDM",
+      "33.0_WISDM",
+      "34.0_PEDAP",
+      "395.0_RT-CGM",
+      "457.0_RT-CGM",
+      "478.0_RT-CGM",
+      "487.0_RT-CGM",
+      "51.0_SENCE",
+      "62.0_SENCE",
+      "74.0_CITY",
+      "80.0_WISDM",
+      "90.0_SHD",
+      "98.0_CITY"
+    ],
+    "test": [
+      "100.0_SENCE",
+      "1006_0_20210114_ShanghaiT1D",
+      "105.0_CITY",
+      "119.0_WISDM",
+      "122.0_CITY",
+      "128.0_SENCE",
+      "134.0_RT-CGM",
+      "140.0_SHD",
+      "147.0_RT-CGM",
+      "15.0_DLCP3",
+      "188.0_RBG",
+      "239.0_RT-CGM",
+      "25.0_DLCP3",
+      "293.0_RBG",
+      "307.0_RT-CGM",
+      "32.0_RBG",
+      "359.0_RT-CGM",
+      "36.0_WISDM",
+      "404.0_RT-CGM",
+      "43.0_PEDAP",
+      "49.0_DLCP3",
+      "57.0_SHD",
+      "63.0_RT-CGM",
+      "71.0_RT-CGM",
+      "75.0_PEDAP",
+      "85.0_WISDM",
+      "9.0_RBG",
+      "96.0_SHD",
+      "976.0_DDATSHR",
+      "HUPA0022P_HUPA-UCM"
+    ]
+  },
+  "per_subject": {
+    "004_D1NAMO": {
+      "database": "D1NAMO",
+      "has_event": true,
+      "split": "train"
+    },
+    "1.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "10.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "100.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "test"
+    },
+    "1006_0_20210114_ShanghaiT1D": {
+      "database": "ShanghaiT1D",
+      "has_event": false,
+      "split": "test"
+    },
+    "1007_0_20210726_ShanghaiT1D": {
+      "database": "ShanghaiT1D",
+      "has_event": false,
+      "split": "train"
+    },
+    "105.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "test"
+    },
+    "106.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "106.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "val"
+    },
+    "107.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "108.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "109.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "112.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "112.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "115.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "train"
+    },
+    "116.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "116.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "119.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "test"
+    },
+    "12.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "120.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "121.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "122.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "test"
+    },
+    "122.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "123.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "123.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "123.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "val"
+    },
+    "123.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "126.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "126.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "val"
+    },
+    "127.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "val"
+    },
+    "127.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "128.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "test"
+    },
+    "129.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "13.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "13.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "132.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "134.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "135.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "135.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "136.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "136.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "136.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "val"
+    },
+    "137.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "137.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "138.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "139.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "14.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "140.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "test"
+    },
+    "145.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "val"
+    },
+    "147.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "15.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "test"
+    },
+    "15.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "150.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "val"
+    },
+    "152.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "155.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "159.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "val"
+    },
+    "159.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "160.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "160.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "161.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "163.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "164.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "165.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "166.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "166.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "val"
+    },
+    "169.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "17.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "170.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "170.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "val"
+    },
+    "171.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "172.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "174.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "174.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "175.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "181.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "185.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "186.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "187.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "val"
+    },
+    "188.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "test"
+    },
+    "189.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "201.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "203.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "209.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "21.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "21.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "213.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "213.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "214.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "215.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "217.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "218.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "218.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "22.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "226.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "227.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "23.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "23.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "236.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "236.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "237.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "239.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "24.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "val"
+    },
+    "24.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "25.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "test"
+    },
+    "261.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "266.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "28.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "val"
+    },
+    "283.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "287.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "29.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "val"
+    },
+    "290.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "val"
+    },
+    "293.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "test"
+    },
+    "296.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "30.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "val"
+    },
+    "305.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "train"
+    },
+    "307.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "308.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "31.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "32.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "test"
+    },
+    "321.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "33.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "33.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "val"
+    },
+    "34.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "val"
+    },
+    "34.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "34.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "341.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "35.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "35.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "359.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "36.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "test"
+    },
+    "362.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "369.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "38.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "381.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "383.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "393.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "395.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "398.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "40.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "40.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "404.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "test"
+    },
+    "405.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "41.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "43.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "43.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "test"
+    },
+    "43.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "43.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "434.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "436.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "train"
+    },
+    "441.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "45.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "457.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "459.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "472.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "478.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "487.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "val"
+    },
+    "488.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "49.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "test"
+    },
+    "491.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "train"
+    },
+    "5.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "train"
+    },
+    "5.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "502.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "51.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "51.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "val"
+    },
+    "53.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "57.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "test"
+    },
+    "59.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "62.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "val"
+    },
+    "62.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "63.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "63.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "65.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "66.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "67.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "7.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "71.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "test"
+    },
+    "73.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "74.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "val"
+    },
+    "75.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "test"
+    },
+    "77.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "80.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "val"
+    },
+    "81.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "81.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "train"
+    },
+    "81.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": false,
+      "split": "train"
+    },
+    "85.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "85.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "test"
+    },
+    "86.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "86.0_DLCP3": {
+      "database": "DLCP3",
+      "has_event": true,
+      "split": "train"
+    },
+    "86.0_PEDAP": {
+      "database": "PEDAP",
+      "has_event": true,
+      "split": "train"
+    },
+    "9.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "train"
+    },
+    "9.0_RBG": {
+      "database": "RBG",
+      "has_event": true,
+      "split": "test"
+    },
+    "9.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "90.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "val"
+    },
+    "92.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "95.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "train"
+    },
+    "95.0_WISDM": {
+      "database": "WISDM",
+      "has_event": true,
+      "split": "train"
+    },
+    "96.0_SENCE": {
+      "database": "SENCE",
+      "has_event": true,
+      "split": "train"
+    },
+    "96.0_SHD": {
+      "database": "SHD",
+      "has_event": true,
+      "split": "test"
+    },
+    "97.0_RT-CGM": {
+      "database": "RT-CGM",
+      "has_event": true,
+      "split": "train"
+    },
+    "976.0_DDATSHR": {
+      "database": "DDATSHR",
+      "has_event": true,
+      "split": "test"
+    },
+    "98.0_CITY": {
+      "database": "CITY",
+      "has_event": true,
+      "split": "val"
+    },
+    "995.0_DDATSHR": {
+      "database": "DDATSHR",
+      "has_event": true,
+      "split": "train"
+    },
+    "HUPA0019P_HUPA-UCM": {
+      "database": "HUPA-UCM",
+      "has_event": false,
+      "split": "train"
+    },
+    "HUPA0022P_HUPA-UCM": {
+      "database": "HUPA-UCM",
+      "has_event": false,
+      "split": "test"
+    },
+    "HUPA0028P_HUPA-UCM": {
+      "database": "HUPA-UCM",
+      "has_event": true,
+      "split": "train"
+    },
+    "T1GDUJA": {
+      "database": "T1GDUJA",
+      "has_event": true,
+      "split": "train"
+    }
+  }
+}

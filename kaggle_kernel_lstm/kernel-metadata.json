@@ -1,0 +1,1 @@
+{"code_file": "lstm_baseline.ipynb", "dataset_sources": ["ngccunghunh/hepa-pilota-bundle"], "enable_gpu": true, "enable_internet": true, "id": "ngccunghunh/hepa-pilota-lstm-baseline", "is_private": true, "kernel_type": "notebook", "language": "python", "title": "HEPA PilotA LSTM baseline"}
